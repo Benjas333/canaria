@@ -121,6 +121,6 @@ the two versions.  They are essentially different layouts as far as your brain i
 To get around this problem it makes sense to have an OS keyboard layout that maps the ortho version
 of Canaria back to rowstag.
 
-For Windows I have made [`Canariastag`](https://github.com/christoofar/canaria/tree/main/canariastag-windows) 
+For Windows I have made [ Canariastag ](./canariastag/)
 which is a translation of this ortho layout back to the standard rowstag.   I haven't had an 
 opportunity to test it, but if you get the chance to, please open an issue and let me know how it went.

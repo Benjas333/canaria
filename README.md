@@ -5,14 +5,14 @@ An optimized and ergonomic alternative ANSI keyboard layout for English and Span
 You can get the latest [over here](https://github.com/christoofar/canaria/releases/tag/latest)
 
 ### vim-like key bindings
-Courtesy of [@ajgrf](https://github.com/ajgrf), there are configuration files with suggested vim-like key bindings for your favorite FOSS tools (to restore your shortcut keys back to your original muscle-memory). See the [documentation](./canaria-vim-bindings/README.md) for more information.
+Courtesy of [@ajgrf](https://github.com/ajgrf), there are configuration files with suggested vim-like key bindings for your favorite FOSS tools (to restore your shortcut keys back to your original muscle-memory). See the [documentation](./vim-bindings/README.md) for more information.
 
 ## The layout
 If you are on an ANSI rowstag (U.S. standard) keyboard, use this version:
 ![image](https://github.com/christoofar/canaria/assets/5059144/55472c0b-efe9-4dce-8002-5a4227e5ff7c)
 
 ## Ortho version
-Interested in putting Canaria on your Ortho board? [Read the guide](Ortho_README.md).
+Interested in putting Canaria on your Ortho board? [Read the guide](./Ortho_README.md).
 ![image](https://github.com/christoofar/canaria/assets/5059144/4626f9fe-e07b-4224-b35f-2c6f5b6315d7)
 
 Canaria is based on the community-optimized keyboard layout [Canary](https://github.com/Apsu/Canary), with one small change added to improve its usefulness to people in the Americas who speak and write in both English and Spanish.  For a deep-dive on the optimizations this layout has, visit the [Canary](https://github.com/Apsu/Canary) git.  Canary is a `CRST` layout that features a homerow well-suited to bilingual EN/ES users in Latin America. 
