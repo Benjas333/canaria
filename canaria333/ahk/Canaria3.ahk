@@ -750,34 +750,7 @@ SC028::Send {Blind}{U+002c} ; ,
 
 ; QWERTY ~
 #if
-SC029::
-; `
-if (DeadKeys.item("``") == "") {
-  DeadKeys.item("``") := ComObjCreate("Scripting.Dictionary")
-  DeadKeys.item("``").item("n") := "ñ"
-  DeadKeys.item("``").item("o") := "ó"
-  DeadKeys.item("``").item("u") := "ú"
-  DeadKeys.item("``").item("``") := "``"
-  DeadKeys.item("``").item("e") := "é"
-  DeadKeys.item("``").item("i") := "í"
-  DeadKeys.item("``").item("a") := "á"
-  DeadKeys.item("``").item(";") := "ü"
-  DeadKeys.item("``").item("4") := "¢"
-  DeadKeys.item("``").item("0") := "¡"
-  DeadKeys.item("``").item("-") := "—"
-  DeadKeys.item("``").item("/") := "¿"
-  DeadKeys.item("``").item("N") := "Ñ"
-  DeadKeys.item("``").item("O") := "Ó"
-  DeadKeys.item("``").item("U") := "Ú"
-  DeadKeys.item("``").item("I") := "Í"
-  DeadKeys.item("``").item("A") := "Á"
-  DeadKeys.item("``").item(":") := "Ü"
-  DeadKeys.item("``").item("$") := "¢"
-  DeadKeys.item("``").item("?") := "¿"
-  DeadKeys.item("``").item(" ") := "``"
-}
-DeadKey("``", DeadKeys.item("``"), "cdk:``")
-Return
+SC029::Send {Blind}{U+0060} ; `
 +SC029::Send {Blind}{U+007e} ; ~
 ^SC029::Return
 !^SC029::Return

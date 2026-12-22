@@ -45,13 +45,13 @@
       <key code="18" output="1" />
       <key code="19" output="2" />
       <key code="20" output="3" />
-      <key code="21" action="4" />
+      <key code="21" output="4" />
       <key code="23" output="5" />
       <key code="22" output="6" />
       <key code="26" output="7" />
       <key code="28" output="8" />
       <key code="25" output="9" />
-      <key code="29" action="0" />
+      <key code="29" output="0" />
       <key code="27" output="[" />
       <key code="24" output="]" />
       <key code="12" output="w" />
@@ -61,10 +61,10 @@
       <key code="17" output="k" />
       <key code="16" output="z" />
       <key code="32" output="j" />
-      <key code="34" action="o" />
-      <key code="31" action="u" />
+      <key code="34" output="o" />
+      <key code="31" output="u" />
       <key code="35" output="&#39;" />
-      <key code="33" action=";" />
+      <key code="33" output=";" />
       <key code="30" output="=" />
       <key code="0" output="c" />
       <key code="1" output="r" />
@@ -72,12 +72,12 @@
       <key code="3" output="t" />
       <key code="5" output="b" />
       <key code="4" output="f" />
-      <key code="38" action="n" />
-      <key code="40" action="e" />
-      <key code="37" action="i" />
-      <key code="41" action="a" />
+      <key code="38" output="n" />
+      <key code="40" output="e" />
+      <key code="37" output="i" />
+      <key code="41" output="a" />
       <key code="39" output="," />
-      <key code="10" action="dead:`" />
+      <key code="10" output="`" />
       <key code="42" output="\" />
       <key code="6" output="x" />
       <key code="7" output="v" />
@@ -87,9 +87,9 @@
       <key code="45" output="m" />
       <key code="46" output="h" />
       <key code="43" output="." />
-      <key code="47" action="-" />
-      <key code="44" action="/" />
-      <key code="49" action=" " />
+      <key code="47" output="-" />
+      <key code="44" output="/" />
+      <key code="49" output=" " />
       <key code="65" output="." />
       <key code="53" output="&#27;" />
       <key code="122" output="&#16;" />
@@ -121,28 +121,28 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
     <keyMap index="1">
       <key code="18" output="!" />
       <key code="19" output="@" />
       <key code="20" output="#" />
-      <key code="21" action="$" />
+      <key code="21" output="$" />
       <key code="23" output="%" />
       <key code="22" output="^" />
       <key code="26" output="&#38;" />
@@ -158,10 +158,10 @@
       <key code="17" output="K" />
       <key code="16" output="Z" />
       <key code="32" output="J" />
-      <key code="34" action="O" />
-      <key code="31" action="U" />
+      <key code="34" output="O" />
+      <key code="31" output="U" />
       <key code="35" output="_" />
-      <key code="33" action=":" />
+      <key code="33" output=":" />
       <key code="30" output="+" />
       <key code="0" output="C" />
       <key code="1" output="R" />
@@ -169,11 +169,11 @@
       <key code="3" output="T" />
       <key code="5" output="B" />
       <key code="4" output="F" />
-      <key code="38" action="N" />
+      <key code="38" output="N" />
       <key code="40" output="E" />
-      <key code="37" action="I" />
-      <key code="41" action="A" />
-      <key code="39" action="?" />
+      <key code="37" output="I" />
+      <key code="41" output="A" />
+      <key code="39" output="?" />
       <key code="10" output="~" />
       <key code="42" output="|" />
       <key code="6" output="X" />
@@ -186,7 +186,7 @@
       <key code="43" output="&#62;" />
       <key code="47" output="&#34;" />
       <key code="44" output="&#60;" />
-      <key code="49" action=" " />
+      <key code="49" output=" " />
       <key code="65" output="." />
       <key code="53" output="&#27;" />
       <key code="122" output="&#16;" />
@@ -218,21 +218,21 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
     <keyMap index="2">
@@ -266,21 +266,21 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
     <keyMap index="3">
@@ -325,21 +325,21 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
     <keyMap index="4">
@@ -380,34 +380,34 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
     <keyMap index="5">
       <key code="18" output="1" />
       <key code="19" output="2" />
       <key code="20" output="3" />
-      <key code="21" action="4" />
+      <key code="21" output="4" />
       <key code="23" output="5" />
       <key code="22" output="6" />
       <key code="26" output="7" />
       <key code="28" output="8" />
       <key code="25" output="9" />
-      <key code="29" action="0" />
+      <key code="29" output="0" />
       <key code="27" output="[" />
       <key code="24" output="]" />
       <key code="12" output="W" />
@@ -417,10 +417,10 @@
       <key code="17" output="K" />
       <key code="16" output="Z" />
       <key code="32" output="J" />
-      <key code="34" action="O" />
-      <key code="31" action="U" />
+      <key code="34" output="O" />
+      <key code="31" output="U" />
       <key code="35" output="&#39;" />
-      <key code="33" action=";" />
+      <key code="33" output=";" />
       <key code="30" output="=" />
       <key code="0" output="C" />
       <key code="1" output="R" />
@@ -428,12 +428,12 @@
       <key code="3" output="T" />
       <key code="5" output="B" />
       <key code="4" output="F" />
-      <key code="38" action="N" />
+      <key code="38" output="N" />
       <key code="40" output="E" />
-      <key code="37" action="I" />
-      <key code="41" action="A" />
+      <key code="37" output="I" />
+      <key code="41" output="A" />
       <key code="39" output="," />
-      <key code="10" action="dead:`" />
+      <key code="10" output="`" />
       <key code="42" output="\" />
       <key code="6" output="X" />
       <key code="7" output="V" />
@@ -443,9 +443,9 @@
       <key code="45" output="M" />
       <key code="46" output="H" />
       <key code="43" output="." />
-      <key code="47" action="-" />
-      <key code="44" action="/" />
-      <key code="49" action=" " />
+      <key code="47" output="-" />
+      <key code="44" output="/" />
+      <key code="49" output=" " />
       <key code="65" output="." />
       <key code="53" output="&#27;" />
       <key code="122" output="&#16;" />
@@ -477,28 +477,28 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
     <keyMap index="6">
       <key code="18" output="!" />
       <key code="19" output="@" />
       <key code="20" output="#" />
-      <key code="21" action="$" />
+      <key code="21" output="$" />
       <key code="23" output="%" />
       <key code="22" output="^" />
       <key code="26" output="&#38;" />
@@ -514,10 +514,10 @@
       <key code="17" output="k" />
       <key code="16" output="z" />
       <key code="32" output="j" />
-      <key code="34" action="o" />
-      <key code="31" action="u" />
+      <key code="34" output="o" />
+      <key code="31" output="u" />
       <key code="35" output="_" />
-      <key code="33" action=":" />
+      <key code="33" output=":" />
       <key code="30" output="+" />
       <key code="0" output="c" />
       <key code="1" output="r" />
@@ -525,11 +525,11 @@
       <key code="3" output="t" />
       <key code="5" output="b" />
       <key code="4" output="f" />
-      <key code="38" action="n" />
-      <key code="40" action="e" />
-      <key code="37" action="i" />
-      <key code="41" action="a" />
-      <key code="39" action="?" />
+      <key code="38" output="n" />
+      <key code="40" output="e" />
+      <key code="37" output="i" />
+      <key code="41" output="a" />
+      <key code="39" output="?" />
       <key code="10" output="~" />
       <key code="42" output="|" />
       <key code="6" output="x" />
@@ -542,7 +542,7 @@
       <key code="43" output="&#62;" />
       <key code="47" output="&#34;" />
       <key code="44" output="&#60;" />
-      <key code="49" action=" " />
+      <key code="49" output=" " />
       <key code="65" output="." />
       <key code="53" output="&#27;" />
       <key code="122" output="&#16;" />
@@ -574,21 +574,21 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
     <keyMap index="7">
@@ -622,21 +622,21 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
     <keyMap index="8">
@@ -681,21 +681,21 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
     <keyMap index="9">
@@ -736,114 +736,22 @@
       <key code="48" output="&#9;" />
       <key code="36" output="&#13;" />
       <key code="71" output="&#27;" />
-      <key code="75" action="/" />
+      <key code="75" output="/" />
       <key code="67" output="*" />
-      <key code="78" action="-" />
+      <key code="78" output="-" />
       <key code="89" output="7" />
       <key code="91" output="8" />
       <key code="92" output="9" />
       <key code="69" output="+" />
-      <key code="86" action="4" />
+      <key code="86" output="4" />
       <key code="87" output="5" />
       <key code="88" output="6" />
       <key code="83" output="1" />
       <key code="84" output="2" />
       <key code="85" output="3" />
       <key code="76" output="&#3;" />
-      <key code="82" action="0" />
+      <key code="82" output="0" />
       <key code="81" output="=" />
     </keyMap>
   </keyMapSet>
-  <actions>
-    <action id="dead:`">
-      <when state="none" next="dead:`" />
-    </action>
-    <action id=" ">
-      <when state="none" output=" " />
-      <when state="dead:`" output="`" />
-    </action>
-    <action id="$">
-      <when state="none" output="$" />
-      <when state="dead:`" output="¢" />
-    </action>
-    <action id="-">
-      <when state="none" output="-" />
-      <when state="dead:`" output="—" />
-    </action>
-    <action id="/">
-      <when state="none" output="/" />
-      <when state="dead:`" output="¿" />
-    </action>
-    <action id="0">
-      <when state="none" output="0" />
-      <when state="dead:`" output="¡" />
-    </action>
-    <action id="4">
-      <when state="none" output="4" />
-      <when state="dead:`" output="¢" />
-    </action>
-    <action id=":">
-      <when state="none" output=":" />
-      <when state="dead:`" output="Ü" />
-    </action>
-    <action id=";">
-      <when state="none" output=";" />
-      <when state="dead:`" output="ü" />
-    </action>
-    <action id="?">
-      <when state="none" output="?" />
-      <when state="dead:`" output="¿" />
-    </action>
-    <action id="A">
-      <when state="none" output="A" />
-      <when state="dead:`" output="Á" />
-    </action>
-    <action id="I">
-      <when state="none" output="I" />
-      <when state="dead:`" output="Í" />
-    </action>
-    <action id="N">
-      <when state="none" output="N" />
-      <when state="dead:`" output="Ñ" />
-    </action>
-    <action id="O">
-      <when state="none" output="O" />
-      <when state="dead:`" output="Ó" />
-    </action>
-    <action id="U">
-      <when state="none" output="U" />
-      <when state="dead:`" output="Ú" />
-    </action>
-    <action id="`">
-      <when state="none" output="`" />
-      <when state="dead:`" output="`" />
-    </action>
-    <action id="a">
-      <when state="none" output="a" />
-      <when state="dead:`" output="á" />
-    </action>
-    <action id="e">
-      <when state="none" output="e" />
-      <when state="dead:`" output="é" />
-    </action>
-    <action id="i">
-      <when state="none" output="i" />
-      <when state="dead:`" output="í" />
-    </action>
-    <action id="n">
-      <when state="none" output="n" />
-      <when state="dead:`" output="ñ" />
-    </action>
-    <action id="o">
-      <when state="none" output="o" />
-      <when state="dead:`" output="ó" />
-    </action>
-    <action id="u">
-      <when state="none" output="u" />
-      <when state="dead:`" output="ú" />
-    </action>
-  </actions>
-  <terminators>
-    <when state="dead:`" output="`" />
-  </terminators>
 </keyboard>

@@ -42,7 +42,7 @@
     { "pos": "L", "shortcutPos": "L", "letters": [ "i", "I", "", "í", "Í" ], "capslock": true },
     { "pos": ";", "shortcutPos": ";", "letters": [ "a", "A", "", "á", "Á" ], "capslock": true },
     { "pos": "'", "shortcutPos": "'", "letters": [ ",", "?", "", "¿", "" ], "capslock": false },
-    { "pos": "~", "shortcutPos": "~", "letters": [ "cdk:`", "~", "", "", "" ], "capslock": false },
+    { "pos": "~", "shortcutPos": "~", "letters": [ "`", "~", "", "", "" ], "capslock": false },
     { "pos": "\\", "shortcutPos": "\\", "letters": [ "\\", "|", "", "", "" ], "capslock": false },
     { "pos": "Z", "shortcutPos": "Z", "letters": [ "x", "X", "", "", "" ], "capslock": true },
     { "pos": "X", "shortcutPos": "X", "letters": [ "v", "V", "", "", "" ], "capslock": true },
@@ -56,34 +56,5 @@
     { "pos": "/", "shortcutPos": "/", "letters": [ "/", "<", "", "", "" ], "capslock": false },
     { "pos": "Space", "shortcutPos": "Space", "letters": [ " ", " ", "", "", "" ], "capslock": false },
     { "pos": "KP_Dec", "shortcutPos": "KP_Dec", "letters": [ ".", ".", "", "", "" ], "capslock": false }
-  ],
-  "customDeadKeys": [
-    {
-      "name": "`",
-      "baseChar": "`",
-      "stringMap": [
-        [ "n", "ñ" ],
-        [ "o", "ó" ],
-        [ "u", "ú" ],
-        [ "`", "`" ],
-        [ "e", "é" ],
-        [ "i", "í" ],
-        [ "a", "á" ],
-        [ ";", "ü" ],
-        [ "4", "¢" ],
-        [ "0", "¡" ],
-        [ "-", "—" ],
-        [ "/", "¿" ],
-        [ "N", "Ñ" ],
-        [ "O", "Ó" ],
-        [ "U", "Ú" ],
-        [ "I", "Í" ],
-        [ "A", "Á" ],
-        [ ":", "Ü" ],
-        [ "$", "¢" ],
-        [ "?", "¿" ],
-        [ " ", "`" ]
-      ]
-    }
   ]
 }
