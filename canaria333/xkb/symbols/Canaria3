@@ -48,10 +48,8 @@ xkb_symbols "basic" {
     key.type[Group1] = "NONE_SHIFT_CONTROL_ALT+CONTROL_SHIFT+ALT+CONTROL_ALPHABETIC";
     key <AB01> { [            x,            X,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key <AB02> { [            v,            V,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
-    key.type[Group1] = "NONE_SHIFT_CONTROL_ALT+CONTROL_SHIFT+ALT+CONTROL";
-    key <AB03> { [            g,            D,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
-    key <AB04> { [            d,            G,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
-    key.type[Group1] = "NONE_SHIFT_CONTROL_ALT+CONTROL_SHIFT+ALT+CONTROL_ALPHABETIC";
+    key <AB03> { [            g,            G,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
+    key <AB04> { [            d,            D,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key <AB05> { [            q,            Q,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key <AB06> { [            m,            M,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key <AB07> { [            h,            H,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };

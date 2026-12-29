@@ -178,8 +178,8 @@
       <key code="42" output="|" />
       <key code="6" output="X" />
       <key code="7" output="V" />
-      <key code="8" output="D" />
-      <key code="9" output="G" />
+      <key code="8" output="G" />
+      <key code="9" output="D" />
       <key code="11" output="Q" />
       <key code="45" output="M" />
       <key code="46" output="H" />
@@ -437,8 +437,8 @@
       <key code="42" output="\" />
       <key code="6" output="X" />
       <key code="7" output="V" />
-      <key code="8" output="g" />
-      <key code="9" output="d" />
+      <key code="8" output="G" />
+      <key code="9" output="D" />
       <key code="11" output="Q" />
       <key code="45" output="M" />
       <key code="46" output="H" />
@@ -534,8 +534,8 @@
       <key code="42" output="|" />
       <key code="6" output="x" />
       <key code="7" output="v" />
-      <key code="8" output="D" />
-      <key code="9" output="G" />
+      <key code="8" output="g" />
+      <key code="9" output="d" />
       <key code="11" output="q" />
       <key code="45" output="m" />
       <key code="46" output="h" />

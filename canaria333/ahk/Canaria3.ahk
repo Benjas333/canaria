@@ -806,16 +806,40 @@ Return
 
 ; QWERTY C
 #if
-SC02e::Send {Blind}{U+0067} ; g
-+SC02e::Send {Blind}{U+0044} ; D
+SC02e::
+if not GetKeyState("CapsLock", "T") {
+  Send {Blind}{U+0067} ; g
+} else {
+  Send {Blind}{U+0047} ; G
+}
+Return
++SC02e::
+if not GetKeyState("CapsLock", "T") {
+  Send {Blind}{U+0047} ; G
+} else {
+  Send {Blind}{U+0067} ; g
+}
+Return
 ^SC02e::Return
 !^SC02e::Return
 +!^SC02e::Return
 
 ; QWERTY V
 #if
-SC02f::Send {Blind}{U+0064} ; d
-+SC02f::Send {Blind}{U+0047} ; G
+SC02f::
+if not GetKeyState("CapsLock", "T") {
+  Send {Blind}{U+0064} ; d
+} else {
+  Send {Blind}{U+0044} ; D
+}
+Return
++SC02f::
+if not GetKeyState("CapsLock", "T") {
+  Send {Blind}{U+0044} ; D
+} else {
+  Send {Blind}{U+0064} ; d
+}
+Return
 ^SC02f::Return
 !^SC02f::Return
 +!^SC02f::Return
