@@ -44,4 +44,24 @@ The layout looks like this
     · · · · · · · · · ·
 ```
 
-It is highly recommended to create a layer adding the AltGr combos on the right hand and common used symbols on the left hand.
+### Layer
+
+It is highly recommended to create a layer adding the AltGr combos.
+
+Personally I use the next one:
+
+```
+· · · · · · · · · · · · ·
+  [ ] { } · · · ó ú ü ¡ · ·
+   + = ( ) ` ~ ñ é í á ¿
+    ! @ # $ % ^ & * | \
+```
+
+And I trigger it using the LSGT key (the extra key from ISO keyboards that's between LShift and QWERTY's `z`
+or Canaria's `x`) with `MO(layer)`.
+
+> [!WARNING]
+> I haven't used this layer long enough to confidently recommend using it at all.
+> I designed it using https://layerbench.github.io/ but it's important to mention
+> I personally consider that LayerBench's default corpuses doesn't have enough symbol samples
+> from actual world use cases.
