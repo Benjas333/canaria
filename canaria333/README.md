@@ -22,7 +22,7 @@ The layout looks like this
 ~ ! @ # $ % ^ & * ( ) { }
   W L Y P K Z J O U _ : + |
    C R S T B F N E I A ?
-    X V D G Q M H > " <
+    X V G D Q M H > " <
 ```
 
 ### AltGr
