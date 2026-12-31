@@ -52,9 +52,9 @@ Personally I use the next one:
 
 ```
 · · · · · · · · · · · · ·
-  [ ] { } · · · ó ú ü ¡ · ·
-   + = ( ) ` ~ ñ é í á ¿
-    ! @ # $ % ^ & * | \
+  ! @ # $ % · · ó ú ü ¡ · ·
+   { } ( ) ` ~ ñ é í á ¿
+    [ ] + = · ^ & * | \
 ```
 
 And I trigger it using the LSGT key (the extra key from ISO keyboards that's between LShift and QWERTY's `z`
