@@ -1,9 +1,17 @@
 # Canaria modification with Graphite Symbols (CanariaGS)
 
+> [!WARNING]
+> This was an experiment I made before making [Canaria333](../canaria333/README.md).
+> This could be considered an alpha version of it and it's deprecated.
+> I don't recommend using it since [akl.gg](https://akl.gg/) benchmarks showed no major benefits
+> from it.
+>
+> You can still try it if you are curious enough.
+
 This modification uses Canaria as the base and implements a symbols distribution inspired on Graphite.
 The only readaptation is the position of `'` as it would collide with the `z` from Canaria.
 
-The layout looks like this
+The layout looks like this:
 
 ### Base
 
