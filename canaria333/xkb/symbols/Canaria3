@@ -27,8 +27,8 @@ xkb_symbols "basic" {
     key <AD08> { [            o,            O,   VoidSymbol,       oacute,       Oacute ] };
     key <AD09> { [            u,            U,   VoidSymbol,       uacute,       Uacute ] };
     key.type[Group1] = "NONE_SHIFT_CONTROL_ALT+CONTROL_SHIFT+ALT+CONTROL";
-    key <AD10> { [   apostrophe,   underscore,   VoidSymbol,   udiaeresis,   Udiaeresis ] };
-    key <AD11> { [    semicolon,        colon,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
+    key <AD10> { [    semicolon,        colon,   VoidSymbol,   udiaeresis,   Udiaeresis ] };
+    key <AD11> { [        minus,   underscore,   VoidSymbol,       emdash,   VoidSymbol ] };
     key <AD12> { [        equal,         plus,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key.type[Group1] = "NONE_SHIFT_CONTROL_ALT+CONTROL_SHIFT+ALT+CONTROL_ALPHABETIC";
     key <AC01> { [            c,            C,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
@@ -42,7 +42,7 @@ xkb_symbols "basic" {
     key <AC09> { [            i,            I,   VoidSymbol,       iacute,       Iacute ] };
     key <AC10> { [            a,            A,   VoidSymbol,       aacute,       Aacute ] };
     key.type[Group1] = "NONE_SHIFT_CONTROL_ALT+CONTROL_SHIFT+ALT+CONTROL";
-    key <AC11> { [        comma,     question,   VoidSymbol, questiondown,   VoidSymbol ] };
+    key <AC11> { [   apostrophe,     question,   VoidSymbol, questiondown,   VoidSymbol ] };
     key <TLDE> { [        grave,   asciitilde,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key <BKSL> { [    backslash,          bar,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key.type[Group1] = "NONE_SHIFT_CONTROL_ALT+CONTROL_SHIFT+ALT+CONTROL_ALPHABETIC";
@@ -54,9 +54,9 @@ xkb_symbols "basic" {
     key <AB06> { [            m,            M,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key <AB07> { [            h,            H,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key.type[Group1] = "NONE_SHIFT_CONTROL_ALT+CONTROL_SHIFT+ALT+CONTROL";
-    key <AB08> { [       period,      greater,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
-    key <AB09> { [        minus,     quotedbl,   VoidSymbol,       emdash,   VoidSymbol ] };
-    key <AB10> { [        slash,         less,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
+    key <AB08> { [        slash,      greater,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
+    key <AB09> { [        comma,     quotedbl,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
+    key <AB10> { [       period,         less,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key <SPCE> { [        space,        space,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
     key <KPDL> { [       period,       period,   VoidSymbol,   VoidSymbol,   VoidSymbol ] };
 };

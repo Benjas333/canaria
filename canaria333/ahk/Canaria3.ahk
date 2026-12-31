@@ -470,18 +470,18 @@ Return
 
 ; QWERTY P
 #if
-SC019::Send {Blind}{U+0027} ; '
-+SC019::Send {Blind}{U+005f} ; _
+SC019::Send {Blind}{U+003b} ; ;
++SC019::Send {Blind}{U+003a} ; :
 ^SC019::Return
 !^SC019::Send {Blind}{U+00fc} ; ü
 +!^SC019::Send {Blind}{U+00dc} ; Ü
 
 ; QWERTY [
 #if
-SC01a::Send {Blind}{U+003b} ; ;
-+SC01a::Send {Blind}{U+003a} ; :
+SC01a::Send {Blind}{U+002d} ; -
++SC01a::Send {Blind}{U+005f} ; _
 ^SC01a::Return
-!^SC01a::Return
+!^SC01a::Send {Blind}{U+2014} ; —
 +!^SC01a::Return
 
 ; QWERTY ]
@@ -742,7 +742,7 @@ Return
 
 ; QWERTY '
 #if
-SC028::Send {Blind}{U+002c} ; ,
+SC028::Send {Blind}{U+0027} ; '
 +SC028::Send {Blind}{U+003f} ; ?
 ^SC028::Return
 !^SC028::Send {Blind}{U+00bf} ; ¿
@@ -906,7 +906,7 @@ Return
 
 ; QWERTY ,
 #if
-SC033::Send {Blind}{U+002e} ; .
+SC033::Send {Blind}{U+002f} ; /
 +SC033::Send {Blind}{U+003e} ; >
 ^SC033::Return
 !^SC033::Return
@@ -914,15 +914,15 @@ SC033::Send {Blind}{U+002e} ; .
 
 ; QWERTY .
 #if
-SC034::Send {Blind}{U+002d} ; -
+SC034::Send {Blind}{U+002c} ; ,
 +SC034::Send {Blind}{U+0022} ; "
 ^SC034::Return
-!^SC034::Send {Blind}{U+2014} ; —
+!^SC034::Return
 +!^SC034::Return
 
 ; QWERTY /
 #if
-SC035::Send {Blind}{U+002f} ; /
+SC035::Send {Blind}{U+002e} ; .
 +SC035::Send {Blind}{U+003c} ; <
 ^SC035::Return
 !^SC035::Return

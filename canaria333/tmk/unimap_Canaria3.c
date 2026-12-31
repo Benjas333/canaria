@@ -33,9 +33,9 @@ const action_t actionmaps[][UNIMAP_ROWS][UNIMAP_COLS] PROGMEM = {
                F13, F14, F15, F16, F17, F18, F19, F20, F21, F22, F23, F24,
      ESC,       F1,  F2,  F3,  F4,  F5,  F6,  F7,  F8,  F9, F10, F11, F12,          PSCR,SLCK,PAUS,         VOLD,VOLU,MUTE,
      GRV,   1,   2,   3,   4,   5,   6,   7,   8,   9,   0,LBRC,RBRC,JYEN,BSPC,      INS,HOME,PGUP,    NLCK,PSLS,PAST,PMNS,
-     TAB,   W,   L,   Y,   P,   K,   Z,   J,   O,   U,QUOT,SCLN, EQL,     BSLS,      DEL, END,PGDN,      P7,  P8,  P9,PPLS,
-    CAPS,   C,   R,   S,   T,   B,   F,   N,   E,   I,   A,COMM,     NUHS, ENT,                          P4,  P5,  P6,PCMM,
-     FN0,NUBS,   X,   V,   G,   D,   Q,   M,   H, DOT,MINS,SLSH,       RO, FN1,            UP,           P1,  P2,  P3,PENT,
+     TAB,   W,   L,   Y,   P,   K,   Z,   J,   O,   U,SCLN,MINS, EQL,     BSLS,      DEL, END,PGDN,      P7,  P8,  P9,PPLS,
+    CAPS,   C,   R,   S,   T,   B,   F,   N,   E,   I,   A,QUOT,     NUHS, ENT,                          P4,  P5,  P6,PCMM,
+     FN0,NUBS,   X,   V,   G,   D,   Q,   M,   H,SLSH,COMM, DOT,       RO, FN1,            UP,           P1,  P2,  P3,PENT,
     LCTL,LGUI,LALT,MHEN,           SPC,          HENK,KANA,RALT,RGUI, APP,RCTL,     LEFT,DOWN,RGHT,      P0,      DOT,PEQL
     ),
     // Shift
@@ -43,9 +43,9 @@ const action_t actionmaps[][UNIMAP_ROWS][UNIMAP_COLS] PROGMEM = {
               TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,
     TRNS,     TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,          TRNS,TRNS,TRNS,         TRNS,TRNS,TRNS,
     TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,     TRNS,TRNS,TRNS,    TRNS,TRNS,TRNS,TRNS,
-    TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,MINS,TRNS,TRNS,     TRNS,     TRNS,TRNS,TRNS,    TRNS,TRNS,TRNS,TRNS,
+    TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,     TRNS,     TRNS,TRNS,TRNS,    TRNS,TRNS,TRNS,TRNS,
     TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,SLSH,     TRNS,TRNS,                        TRNS,TRNS,TRNS,TRNS,
-    TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,QUOT,COMM,     TRNS,TRNS,          TRNS,         TRNS,TRNS,TRNS,TRNS,
+    TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,TRNS, DOT,QUOT,COMM,     TRNS,TRNS,          TRNS,         TRNS,TRNS,TRNS,TRNS,
     TRNS,TRNS,TRNS,TRNS,          TRNS,          TRNS,TRNS,TRNS,TRNS,TRNS,TRNS,     TRNS,TRNS,TRNS,    TRNS,      FN2,TRNS
     ),
 };
